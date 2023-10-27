@@ -1,5 +1,4 @@
-#1.5
-October 2023
+#2.0 October 2023
 ## Breaking Changes
 * Removed dependency on [platform-js](https://github.com/bestiejs/platform.js). This is now optional
 and platform details can be passed in as an argument in the constructor.
